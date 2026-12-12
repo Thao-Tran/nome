@@ -4,7 +4,6 @@
 
     profiles = {
       docker = {
-        name = "docker";
         setDockerHost = true;
         isActive = true;
         isService = true;
